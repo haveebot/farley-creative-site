@@ -85,8 +85,9 @@ function Section({
   const width = section.width ?? 1440;
   const height = section.height ?? 900;
 
+  // A #link lands the section just under the sticky top bar (44px + border).
   return (
-    <div className="relative">
+    <div id={section.id} className="relative scroll-mt-[45px]">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={section.src}
@@ -130,6 +131,24 @@ function HotSpot({
   const className =
     "absolute transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b5945a]";
 
+  if (link.href.startsWith("#")) {
+    return (
+      <a
+        href={link.href}
+        onClick={(e) => {
+          const target = document.getElementById(link.href.slice(1));
+          if (!target) return;
+          e.preventDefault();
+          const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          target.scrollIntoView({ behavior: still ? "auto" : "smooth" });
+        }}
+        aria-label={link.label}
+        title={link.label}
+        className={className}
+        style={style}
+      />
+    );
+  }
   if (/^https?:\/\//.test(link.href)) {
     return (
       <a

@@ -33,7 +33,10 @@ export type PreviewLink = {
   y: number;
   w: number;
   h: number;
-  /** A page slug in the same preview ("" is home) or a full https:// URL. */
+  /**
+   * A page slug in the same preview ("" is home), `#id` for a section on the
+   * same page, or a full https:// URL.
+   */
   href: string;
   /** Read by screen readers and shown on hover. */
   label: string;
@@ -42,6 +45,8 @@ export type PreviewLink = {
 export type PreviewSection = {
   src: string;
   alt: string;
+  /** Anchor for `#id` links from elsewhere on the page. */
+  id?: string;
   /** Design size in px. Sections default to the 1440×900 Canva frame. */
   width?: number;
   height?: number;
@@ -93,6 +98,15 @@ const tannerArbitration = (href: string): PreviewSection => ({
   src: `${TANNER_V2}/home-5.jpg`,
   alt: "Arbitration: efficiency and fairness from a former judge",
   links: [{ x: 1034, y: 761, w: 316, h: 76, href, label: "Request Tanner" }],
+});
+
+// The Arbitration page's four Q&A buttons jump down to these answer pages,
+// each with its own Request Tanner button.
+const tannerQA = (id: string, n: number, alt: string): PreviewSection => ({
+  id,
+  src: `${TANNER_V2}/arbitration-${n}.jpg`,
+  alt,
+  links: [{ x: 60, y: 734, w: 360, h: 76, href: "contact", label: "Request Tanner" }],
 });
 
 const TANNER_SITE: PreviewSite = {
@@ -197,7 +211,17 @@ const TANNER_SITE: PreviewSite = {
         {
           src: `${TANNER_V2}/arbitration-1.jpg`,
           alt: "Arbitration Q&A: Tanner in his own words",
+          links: [
+            { x: 82, y: 178, w: 430, h: 66, href: "#most-memorable-case", label: "Most memorable case" },
+            { x: 82, y: 330, w: 430, h: 66, href: "#force-majeure", label: "Force majeure" },
+            { x: 82, y: 482, w: 430, h: 66, href: "#court-vs-arbitration", label: "Court vs. arbitration" },
+            { x: 82, y: 634, w: 430, h: 66, href: "#why-arbitration", label: "Why arbitration" },
+          ],
         },
+        tannerQA("most-memorable-case", 2, "Most memorable case: a $4.5 billion refinery arbitration"),
+        tannerQA("force-majeure", 3, "Force majeure: how much rain is too much rain?"),
+        tannerQA("court-vs-arbitration", 4, "Court vs. arbitration: the courtroom does not close at 5"),
+        tannerQA("why-arbitration", 5, "Why arbitration: the best seat in the house"),
       ],
     },
     about: {
