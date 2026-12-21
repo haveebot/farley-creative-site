@@ -384,6 +384,7 @@ export const TRACKED_DOCS: Record<string, TrackedDoc> = {
     pages: [
       { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-01.jpg", alt: "Hero: chasing SENSUALITY, the practice of living more awake and beautifully wild" },
       { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-02.jpg", alt: "Welcome: Hi, I'm Krissy" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-02b.jpg", alt: "Peony monogram: some things open slowly, so do we" },
       { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-03.jpg", alt: "Beginning again: the Chasing Sensuality wordmark and what it is" },
       { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-04.jpg", alt: "Celebrating sensuality: the art of living fully in your senses" },
       { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-05.jpg", alt: "Seeking the Wild Woman: she's still in there" },
@@ -413,9 +414,17 @@ export const TRACKED_DOCS: Record<string, TrackedDoc> = {
   },
   "chasing-sensuality-twelve-ways-e5ffc7b3": {
     token: "chasing-sensuality-twelve-ways-e5ffc7b3",
-    title: "Chasing Sensuality — Twelve Ways Back to Her",
+    title: "Chasing Sensuality — Exploring Type with Colors",
     label: "Big Type Studies, full set of twelve + monograms",
     file: "/d/chasing-sensuality-twelve-ways-e5ffc7b3.pdf",
+    prospectId: 6,
+    recipient: "Krissy Lilljedahl",
+  },
+  "chasing-sensuality-look-in-action-4d92f5fb": {
+    token: "chasing-sensuality-look-in-action-4d92f5fb",
+    title: "Chasing Sensuality — The Look, in Action",
+    label: "Mockups: Instagram, Substack email, stories",
+    file: "/d/chasing-sensuality-look-in-action-4d92f5fb.pdf",
     prospectId: 6,
     recipient: "Krissy Lilljedahl",
   },
