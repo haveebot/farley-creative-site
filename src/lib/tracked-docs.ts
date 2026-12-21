@@ -377,6 +377,40 @@ export const TRACKED_DOCS: Record<string, TrackedDoc> = {
     prospectId: 6,
     recipient: "Krissy Lilljedahl",
   },
+  "chasing-sensuality-website-quiet-coastal-66ef9711": {
+    token: "chasing-sensuality-website-quiet-coastal-66ef9711",
+    title: "Chasing Sensuality — Website, Quiet Coastal",
+    label: "Website Homepage (Quiet Coastal palette)",
+    pages: [
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-01.jpg", alt: "Hero: chasing SENSUALITY, the practice of living more awake and beautifully wild" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-02.jpg", alt: "Welcome: Hi, I'm Krissy" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-03.jpg", alt: "Beginning again: the Chasing Sensuality wordmark and what it is" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-04.jpg", alt: "Celebrating sensuality: the art of living fully in your senses" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-05.jpg", alt: "Seeking the Wild Woman: she's still in there" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-06.jpg", alt: "Sensuality = presence" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-07.jpg", alt: "The Sunday Letter: letters for living more awake" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-08.jpg", alt: "Join me: let's take time, with the sign-up" },
+      { src: "/d/chasing-sensuality-website-quiet-coastal-66ef9711/qc-09.jpg", alt: "Footer" },
+    ],
+    prospectId: 6,
+    recipient: "Krissy Lilljedahl",
+  },
+  "chasing-sensuality-brand-kit-quiet-coastal-2a4fc912": {
+    token: "chasing-sensuality-brand-kit-quiet-coastal-2a4fc912",
+    title: "Chasing Sensuality — Brand Kit, Quiet Coastal",
+    label: "Brand Kit (Quiet Coastal palette)",
+    file: "/d/chasing-sensuality-brand-kit-quiet-coastal-2a4fc912.pdf",
+    prospectId: 6,
+    recipient: "Krissy Lilljedahl",
+  },
+  "chasing-sensuality-big-type-studies-f3f78a66": {
+    token: "chasing-sensuality-big-type-studies-f3f78a66",
+    title: "Chasing Sensuality — Big Type Studies",
+    label: "Big Type Studies",
+    file: "/d/chasing-sensuality-big-type-studies-f3f78a66.pdf",
+    prospectId: 6,
+    recipient: "Krissy Lilljedahl",
+  },
 };
 
 export function getTrackedDoc(token: string): TrackedDoc | undefined {
