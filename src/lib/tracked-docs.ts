@@ -411,6 +411,14 @@ export const TRACKED_DOCS: Record<string, TrackedDoc> = {
     prospectId: 6,
     recipient: "Krissy Lilljedahl",
   },
+  "chasing-sensuality-twelve-ways-e5ffc7b3": {
+    token: "chasing-sensuality-twelve-ways-e5ffc7b3",
+    title: "Chasing Sensuality — Twelve Ways Back to Her",
+    label: "Big Type Studies, full set of twelve + monograms",
+    file: "/d/chasing-sensuality-twelve-ways-e5ffc7b3.pdf",
+    prospectId: 6,
+    recipient: "Krissy Lilljedahl",
+  },
 };
 
 export function getTrackedDoc(token: string): TrackedDoc | undefined {
